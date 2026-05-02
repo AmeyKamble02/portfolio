@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work With Me | Amey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <p class="brand">AMEY / DEV</p>
+            <div class="top-links">
+                <a class="top-link" href="index.html">Home</a>
+                <a class="top-link" href="#brief">Start Project</a>
+                <a class="top-link" href="#custom-task">Custom Task</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="section reveal">
+        <div class="container work-hero">
+            <div>
+                <p class="eyebrow">Let's Build</p>
+                <h1>Work With Me</h1>
+                <p class="tagline">Modern websites, fast communication, and clean execution.</p>
+                <p class="subtext">If you need a portfolio, landing page, or custom website, share your idea and I will help you ship it.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#brief">Start your project</a>
+                    <a class="btn btn-secondary" href="index.html#projects">See my projects</a>
+                </div>
+            </div>
+            <div class="work-hero-visual hero-3d-scene" aria-hidden="true">
+                <span class="grid-glow"></span>
+                <span class="laser laser-1"></span>
+                <span class="orb orb-main"></span>
+                <span class="shape shape-ring"></span>
+                <span class="shape shape-cube"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section section-alt reveal">
+            <div class="container">
+                <h2>Services</h2>
+                <div class="work-grid">
+                    <article class="card tilt-card reveal">
+                        <h3>Landing Page</h3>
+                        <p class="subtext">For creators and small brands.</p>
+                        <p><strong>Includes:</strong> Conversion-focused design, mobile responsive layout, fast loading.</p>
+                    </article>
+                    <article class="card tilt-card reveal">
+                        <h3>Portfolio Website</h3>
+                        <p class="subtext">For students and personal brands.</p>
+                        <p><strong>Includes:</strong> Hero, projects section, social links, custom visual styling.</p>
+                    </article>
+                    <article class="card tilt-card reveal">
+                        <h3>Custom Website</h3>
+                        <p class="subtext">For unique project requirements.</p>
+                        <p><strong>Includes:</strong> Custom sections, interactions, and tailored user flow.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal">
+            <div class="container">
+                <h2>How We Work</h2>
+                <div class="timeline">
+                    <div class="timeline-item card tilt-card reveal">1. You share your requirements</div>
+                    <div class="timeline-item card tilt-card reveal">2. I send design direction and timeline</div>
+                    <div class="timeline-item card tilt-card reveal">3. I build and share progress updates</div>
+                    <div class="timeline-item card tilt-card reveal">4. Final delivery and handover</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="brief" class="section section-alt reveal">
+            <span class="section-glow section-glow-right" aria-hidden="true"></span>
+            <div class="container work-brief-wrap">
+                <div>
+                    <h2>Project Brief</h2>
+                    <p class="subtext">Fill this and I will reach out with next steps.</p>
+                </div>
+                <form id="project-brief-form" class="work-form card tilt-card">
+                    <label for="client-name">Name</label>
+                    <input id="client-name" name="client-name" type="text" placeholder="Your name" required>
+
+                    <label for="client-email">Email</label>
+                    <input id="client-email" name="client-email" type="email" placeholder="you@example.com" required>
+
+                    <label for="project-type">Project type</label>
+                    <select id="project-type" name="project-type" required>
+                        <option value="">Select one</option>
+                        <option>Landing Page</option>
+                        <option>Portfolio Website</option>
+                        <option>Custom Website</option>
+                    </select>
+
+                    <label for="project-details">What do you need?</label>
+                    <textarea id="project-details" name="project-details" rows="4" placeholder="Tell me about your idea..." required></textarea>
+
+                    <label for="budget">Budget (optional)</label>
+                    <input id="budget" name="budget" type="text" placeholder="Your budget range">
+
+                    <button type="submit" class="btn btn-primary">Submit Brief</button>
+                    <p id="project-brief-status" class="subtext" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="custom-task" class="section reveal">
+            <div class="container work-brief-wrap">
+                <div>
+                    <h2>Custom Task Request</h2>
+                    <p class="subtext">Need help with your own task? Send the brief and I will get back with timeline and pricing.</p>
+                    <div class="card">
+                        <h3>Popular Task Types</h3>
+                        <p><strong>Video Editing:</strong> Reels, shorts, YouTube edits, clean cuts, subtitles.</p>
+                        <p><strong>Thumbnail Designing:</strong> Clickable YouTube thumbnails with strong visual hierarchy.</p>
+                        <p><strong>Other Custom Work:</strong> Content packaging, social creative support, and quick turnaround edits.</p>
+                    </div>
+                </div>
+                <form id="custom-task-form" class="work-form card tilt-card">
+                    <label for="task-client-name">Name</label>
+                    <input id="task-client-name" name="task-client-name" type="text" placeholder="Your name" required>
+
+                    <label for="task-client-email">Email</label>
+                    <input id="task-client-email" name="task-client-email" type="email" placeholder="you@example.com" required>
+
+                    <label for="task-type">Task type</label>
+                    <select id="task-type" name="task-type" required>
+                        <option value="">Select one</option>
+                        <option>Video Editing</option>
+                        <option>Thumbnail Designing</option>
+                        <option>Both Editing + Thumbnail</option>
+                        <option>Other Custom Task</option>
+                    </select>
+
+                    <label for="task-deadline">Deadline</label>
+                    <input id="task-deadline" name="task-deadline" type="text" placeholder="e.g. 3 days / 1 week">
+
+                    <label for="task-budget">Budget (optional)</label>
+                    <input id="task-budget" name="task-budget" type="text" placeholder="Your budget range">
+
+                    <label for="task-details">Task details</label>
+                    <textarea id="task-details" name="task-details" rows="4" placeholder="Share your task details, style, and references..." required></textarea>
+
+                    <button type="submit" class="btn btn-primary">Send Task Request</button>
+                    <p id="custom-task-status" class="subtext" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-wrap">
+            <p>Amey</p>
+            <div class="footer-3d">
+                <span class="cube cube-1" aria-hidden="true"></span>
+                <span class="cube cube-2" aria-hidden="true"></span>
+                <span class="cube cube-3" aria-hidden="true"></span>
+            </div>
+            <p>Built by me</p>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
